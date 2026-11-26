@@ -7,6 +7,7 @@
 ### New Features
 - Upgraded .Net Core 9 > 10
 - Upgraded Angular 20.2.1 > 21.2.17 > 22.0.2
+- Updated launch.json to use the .Net 10 paths
 - Added get months() to GWCommon (Web.Angular\projects\gw-lib\common\services\src\gw-common.service.ts) to support updates to Community Calender
 
 ### Improvements
