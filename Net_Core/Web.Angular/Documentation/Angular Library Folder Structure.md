@@ -116,8 +116,8 @@ package.json (10)
         "name": "@mycompany",
         "version": "0.0.1",
         "peerDependencies": {
-            "@angular/common": "^17.0.0",
-            "@angular/core": "^17.0.0"
+            "@angular/common": "^22.0.2",
+            "@angular/core": "^22.0.2"
         },
         "dependencies": {
             "tslib": "^2.3.0"
